@@ -26,7 +26,7 @@ Hvem kom for sent? Hvem glemte bursdagen? Hvem skylder mest? Botkassa vet.
 
 ## Bruk denne som mal
 
-Botkassen er laget for å kunne gjenbrukes. <brk>Lag din egen kopi på to minutter:
+Botkassen er laget for å kunne gjenbrukes. Lag din egen kopi på to minutter:
 
 1. Trykk **Use this template** eller **Fork** øverst på denne siden.
 2. Gå til **Settings → Pages** i din kopi, velg **Deploy from a branch** og branchen `main`, og trykk **Save**.
@@ -105,6 +105,10 @@ En felles botkasse for hele gjengen ville krevd en server. Da måtte man i tille
 - [ ] Mulighet for den som får boten til å skrive forsvar
 - [ ] «Månedens synder»-oppsummering
 - [ ] Eksport til Excel/CSV
+
+## Om prosjektet
+
+Botkasse er et hobbyprosjekt jeg bruker for å lære webutvikling og sikkerhet ved siden av studiet i digital infrastruktur og cybersikkerhet ved NTNU. Første versjon er laget med hjelp av Claude (AI). Videre utvikling gjør jeg selv.
 
 ## Lisens
 
