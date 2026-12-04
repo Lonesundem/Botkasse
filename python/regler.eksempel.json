@@ -1,8 +1,0 @@
-[
-  { "navn": "For sent",                 "beløp": 20 },
-  { "navn": "Glemt bursdag",            "beløp": 50 },
-  { "navn": "Snakket om jobb på fest",  "beløp": 10 },
-  { "navn": "Svarte ikke i gruppechatten", "beløp": 10 },
-  { "navn": "Avlyste i siste liten",    "beløp": 30 },
-  { "navn": "Dårlig ordspill",          "beløp": 5 }
-]
