@@ -1,0 +1,177 @@
+/* ============================================================
+   Botkasse – stil
+   Fargene styres av temaene under. Bytt tema i appen under «Mer».
+   ============================================================ */
+
+:root,
+[data-theme="bla"] {
+  --bg: #f1f8ff;   --card: #ffffff;  --card2: #dff0ff; --line: #cfe6fb;
+  --text: #0f2a44; --muted: #5f86a8; --soft: #44698a;
+  --accent: #3ba4f5; --accent-ink: #ffffff; --deep: #1d6fb8;
+  --shadow: 29, 111, 184;
+}
+[data-theme="rosa"] {
+  --bg: #fff4f8;   --card: #ffffff;  --card2: #ffe3ee; --line: #f6cfe0;
+  --text: #3a1428; --muted: #a26b86; --soft: #7d4a63;
+  --accent: #ff5fa2; --accent-ink: #ffffff; --deep: #c2185b;
+  --shadow: 194, 24, 91;
+}
+[data-theme="gronn"] {
+  --bg: #f2fbf6;   --card: #ffffff;  --card2: #dcf5e7; --line: #c8ead6;
+  --text: #12361f; --muted: #5d8f72; --soft: #3f6e53;
+  --accent: #2fbf71; --accent-ink: #ffffff; --deep: #1b8a4c;
+  --shadow: 27, 138, 76;
+}
+[data-theme="lilla"] {
+  --bg: #f6f3ff;   --card: #ffffff;  --card2: #ebe4ff; --line: #ddd2fb;
+  --text: #251a4a; --muted: #7d6fb0; --soft: #5b4d8f;
+  --accent: #8b5cf6; --accent-ink: #ffffff; --deep: #6d28d9;
+  --shadow: 109, 40, 217;
+}
+
+:root { --r: 20px; --red: #e5384f; }
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 16px;
+}
+body { padding-top: env(safe-area-inset-top); padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; }
+.wrap { max-width: 640px; margin: 0 auto; padding: 0 16px; }
+
+/* ---------- Topp ---------- */
+header { padding: 18px 0 6px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.logo {
+  width: 58px; height: 58px; border-radius: 50%; flex: none;
+  display: grid; place-items: center; font-size: 30px;
+  background: radial-gradient(circle at 35% 30%, #fff, var(--card2) 55%, var(--accent));
+  box-shadow: 0 4px 14px rgba(var(--shadow), .25);
+}
+.brand h1 { margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -.02em; }
+.brand .sub { margin-top: 2px; }
+
+.stats {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  background: var(--card); border-radius: var(--r); margin: 16px 0 14px; padding: 14px 6px;
+  box-shadow: 0 2px 10px rgba(var(--shadow), .08);
+}
+.stat { text-align: center; }
+.stat .n { font-size: 24px; font-weight: 800; }
+.stat .l { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+/* ---------- Felles ---------- */
+.card {
+  background: var(--card); border-radius: var(--r); margin-bottom: 12px; overflow: hidden;
+  box-shadow: 0 2px 10px rgba(var(--shadow), .08);
+}
+.row { display: flex; align-items: center; gap: 12px; padding: 14px 16px; width: 100%; text-align: left; }
+.av {
+  width: 44px; height: 44px; border-radius: 50%; flex: none; display: grid; place-items: center;
+  background: var(--card2); color: var(--deep); font-weight: 700; font-size: 15px;
+}
+.grow { flex: 1; min-width: 0; }
+.name { font-weight: 700; font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sub { color: var(--soft); font-size: 14px; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.small { font-size: 13px; color: var(--muted); }
+.right { text-align: right; flex: none; }
+.amount { font-weight: 800; font-size: 16px; }
+
+.pill { display: inline-block; margin-top: 4px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.pill.ubetalt { color: #b26a00; background: #fff0d6; }
+.pill.betalt  { color: #1b8a4c; background: #dcf7e7; }
+
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 12px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: none; padding: 8px 14px; border-radius: 999px; background: var(--card); color: var(--muted); font-weight: 600; font-size: 14px; }
+.chip.on { background: var(--accent); color: var(--accent-ink); }
+
+.detail { border-top: 1px solid var(--line); margin: 0 16px; padding: 12px 0 16px; }
+.lbl { font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin: 10px 0 4px; }
+.txt { white-space: pre-wrap; line-height: 1.45; word-wrap: break-word; }
+.chev { color: var(--accent); transition: transform .2s; flex: none; }
+.open .chev { transform: rotate(180deg); }
+
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.btn { padding: 10px 16px; border-radius: 12px; background: var(--card2); font-weight: 600; font-size: 15px; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); }
+.btn.danger { color: var(--red); }
+.btn.wide { width: 100%; padding: 14px; }
+
+.sec-head { display: flex; justify-content: space-between; align-items: center; margin: 8px 0 12px; }
+.sec-head h2 { margin: 0; font-size: 20px; }
+
+.empty { text-align: center; color: var(--muted); padding: 40px 20px; line-height: 1.5; }
+.empty .big { font-size: 44px; margin-bottom: 8px; }
+
+/* ---------- Toppliste ---------- */
+.podium { display: grid; grid-template-columns: 1fr 1.15fr 1fr; gap: 10px; align-items: end; margin: 6px 0 16px; }
+.pod { background: var(--card); border-radius: var(--r); text-align: center; padding: 14px 6px; box-shadow: 0 2px 10px rgba(var(--shadow), .08); }
+.pod .av { margin: 0 auto 8px; }
+.pod.first { padding-top: 20px; background: linear-gradient(160deg, var(--card), var(--card2)); }
+.pod.first .av { width: 56px; height: 56px; font-size: 18px; background: var(--accent); color: var(--accent-ink); }
+.pod .medal { font-size: 22px; }
+.pod .n { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rank { width: 26px; text-align: center; font-weight: 800; color: var(--muted); flex: none; }
+.bar { height: 6px; border-radius: 3px; background: var(--card2); margin-top: 6px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+
+/* ---------- Lovverk ---------- */
+.law { padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start; width: 100%; text-align: left; }
+.law .nr { font-weight: 800; color: var(--deep); flex: none; min-width: 52px; }
+.law .t { font-weight: 700; }
+.law .d { color: var(--soft); font-size: 14px; margin-top: 3px; white-space: pre-wrap; }
+
+/* ---------- Mer ---------- */
+.list-item { display: flex; align-items: center; gap: 10px; padding: 10px 16px; border-bottom: 1px solid var(--line); }
+.list-item:last-child { border: 0; }
+.themes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 0 16px 16px; }
+.theme-btn { border-radius: 14px; padding: 10px 0; font-weight: 700; font-size: 13px; border: 2px solid transparent; }
+.theme-btn.on { border-color: var(--text); }
+
+/* ---------- Bunnmeny ---------- */
+nav.tabbar { position: fixed; left: 0; right: 0; bottom: 0; padding: 0 12px calc(10px + env(safe-area-inset-bottom)); pointer-events: none; z-index: 20; }
+.tabbar .in {
+  pointer-events: auto; max-width: 600px; margin: 0 auto; padding: 6px;
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  background: rgba(255, 255, 255, .93); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--line); border-radius: 28px; box-shadow: 0 6px 24px rgba(var(--shadow), .15);
+}
+.tab { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 0; border-radius: 22px; color: var(--muted); font-size: 11px; font-weight: 500; }
+.tab .ic { font-size: 21px; line-height: 1; }
+.tab.on { background: var(--card2); color: var(--deep); }
+.tab.plus .ic { width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-size: 24px; font-weight: 700; }
+
+/* ---------- Ark (skjema som glir opp) ---------- */
+.sheet-bg { position: fixed; inset: 0; background: rgba(15, 25, 40, .4); z-index: 50; display: flex; align-items: flex-end; justify-content: center; animation: fade .15s; }
+.sheet { background: var(--bg); width: 100%; max-width: 640px; max-height: 92vh; overflow-y: auto; border-radius: 24px 24px 0 0; padding: 8px 18px calc(22px + env(safe-area-inset-bottom)); animation: up .2s ease-out; }
+.grab { width: 40px; height: 5px; border-radius: 3px; background: var(--line); margin: 6px auto 10px; }
+.sheet h3 { margin: 4px 0 14px; font-size: 20px; }
+@keyframes up { from { transform: translateY(40px); opacity: .5; } }
+@keyframes fade { from { opacity: 0; } }
+
+.f { margin-bottom: 14px; }
+.f label { display: block; font-size: 12px; font-weight: 800; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: .05em; }
+.f input, .f select, .f textarea { width: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; font-size: 16px; outline: none; }
+.f textarea { min-height: 84px; resize: vertical; }
+.f input:focus, .f select:focus, .f textarea:focus { border-color: var(--accent); }
+.f-row { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; }
+.pick { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* ---------- Oppsett ---------- */
+.setup { padding-top: 40px; }
+.setup .logo { width: 84px; height: 84px; font-size: 44px; margin: 0 auto 14px; }
+.setup h1 { text-align: center; margin: 0 0 6px; font-size: 30px; letter-spacing: -.02em; }
+.setup p.lead { text-align: center; color: var(--soft); margin: 0 0 26px; line-height: 1.5; }
+.or { text-align: center; color: var(--muted); margin: 14px 0; font-size: 14px; }
+
+/* ---------- Melding nederst ---------- */
+.toast {
+  position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(104px + env(safe-area-inset-bottom));
+  background: var(--text); color: #fff; padding: 10px 12px 10px 16px; border-radius: 14px;
+  font-weight: 600; font-size: 14px; z-index: 80; max-width: 92vw; display: flex; align-items: center; gap: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .2);
+}
+.toast button { color: var(--card2); font-weight: 800; padding: 4px 8px; }
