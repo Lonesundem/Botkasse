@@ -159,6 +159,9 @@ nav.tabbar { position: fixed; left: 0; right: 0; bottom: 0; padding: 0 12px calc
 .f input:focus, .f select:focus, .f textarea:focus { border-color: var(--accent); }
 .f-row { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; }
 .pick { display: flex; flex-wrap: wrap; gap: 8px; }
+.seg { display: grid; grid-template-columns: 1fr 1fr; background: var(--card2); border-radius: 14px; padding: 4px; }
+.seg button { padding: 10px 6px; border-radius: 11px; font-weight: 700; font-size: 14px; color: var(--muted); }
+.seg button.on { background: var(--card); color: var(--deep); box-shadow: 0 1px 4px rgba(var(--shadow), .15); }
 
 /* ---------- Oppsett ---------- */
 .setup { padding-top: 40px; }
