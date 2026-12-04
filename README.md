@@ -16,6 +16,7 @@ Hvem kom for sent? Hvem glemte bursdagen? Hvem skylder mest? Botkassa vet.
 
 - **Gi bøter** med paragraf, begrunnelse og dato
 - **Marker som betalt** og se hvor mye som ligger i kassa
+- **Kroner eller antall**: tell bøter i kroner (20 kr) eller i antall bøter (1, 2, 3 …)
 - **Toppliste** med pall og krone til den som har fått mest i bøter
 - **Eget lovverk**: legg til, endre og slett paragrafer med beløp
 - **Angre**: slettet noe ved en feil? Trykk «Angre»
